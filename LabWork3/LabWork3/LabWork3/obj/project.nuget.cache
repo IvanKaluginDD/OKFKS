@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "DyAVtdV/XU0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Иван\\Desktop\\Labs\\OKFKS\\LabWork3\\LabWork3\\LabWork3\\LabWork3.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Иван\\.nuget\\packages\\meziantou.analyzer\\3.0.318\\meziantou.analyzer.3.0.318.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\roslynator.analyzers\\5.0.1\\roslynator.analyzers.5.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

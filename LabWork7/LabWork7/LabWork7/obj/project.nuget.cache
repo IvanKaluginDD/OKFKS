@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "txoSnTUaAcA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Иван\\Desktop\\Labs\\OKFKS\\LabWork7\\LabWork7\\LabWork7\\LabWork7.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Иван\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\5.9.0-1.26328.17\\microsoft.codeanalysis.analyzers.5.9.0-1.26328.17.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\microsoft.codeanalysis.common\\5.9.0\\microsoft.codeanalysis.common.5.9.0.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\microsoft.codeanalysis.csharp\\5.9.0\\microsoft.codeanalysis.csharp.5.9.0.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\microsoft.codeanalysis.csharp.scripting\\5.9.0\\microsoft.codeanalysis.csharp.scripting.5.9.0.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\microsoft.codeanalysis.scripting.common\\5.9.0\\microsoft.codeanalysis.scripting.common.5.9.0.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.buffers\\4.6.1\\system.buffers.4.6.1.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.collections.immutable\\10.0.1\\system.collections.immutable.10.0.1.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.numerics.vectors\\4.6.1\\system.numerics.vectors.4.6.1.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.reflection.metadata\\10.0.1\\system.reflection.metadata.10.0.1.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.text.encoding.codepages\\8.0.0\\system.text.encoding.codepages.8.0.0.nupkg.sha512",
+    "C:\\Users\\Иван\\.nuget\\packages\\system.threading.tasks.extensions\\4.6.3\\system.threading.tasks.extensions.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}

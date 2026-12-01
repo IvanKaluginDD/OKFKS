@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Obfuscator>
+	<Var name="InPath" value="bin\Release\net9.0" />
+	<Var name="OutPath" value="bin\Release-Obfuscated" />
+	<Var name="KeepPublicApi" value="false"/>
+	<Var name="HidePrivateApi" value="true" />
+	<Var name="HideStrings" value="false" />
+
+	<Module file="$(InPath)\LabWork8.dll">
+		<SkipField type="LabWork8.MyClass" name="^repeatPassword$" isRegEx="true" />
+	</Module>
+</Obfuscator>

@@ -1,0 +1,14 @@
+### 1. Получаем JWT-токен администратора
+POST http://localhost:5044/login?username=admin&password=1234
+
+### 2. Проверяем доступ к /admin (вставь токен из первого ответа)
+GET http://localhost:5044/admin
+Authorization: Bearer СЮДА_ВСТАВЬ_ТОКЕН
+
+### 3. Проверяем /profile с JWT-токеном (задание 5.3)
+GET http://localhost:5044/profile
+Authorization: Bearer СЮДА_ВСТАВЬ_ТОКЕН
+
+### 4. Проверяем отказ в доступе к /user с токеном админа (вернётся 403 Forbidden)
+GET http://localhost:5044/user
+Authorization: Bearer СЮДА_ВСТАВЬ_ТОКЕН

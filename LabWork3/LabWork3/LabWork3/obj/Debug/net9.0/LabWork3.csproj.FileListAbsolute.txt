@@ -1,0 +1,14 @@
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\bin\Debug\net9.0\LabWork3.exe
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\bin\Debug\net9.0\LabWork3.deps.json
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\bin\Debug\net9.0\LabWork3.runtimeconfig.json
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\bin\Debug\net9.0\LabWork3.dll
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\bin\Debug\net9.0\LabWork3.pdb
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\LabWork3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\LabWork3.AssemblyInfoInputs.cache
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\LabWork3.AssemblyInfo.cs
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\LabWork3.csproj.CoreCompileInputs.cache
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\LabWork3.dll
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\refint\LabWork3.dll
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\LabWork3.pdb
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\LabWork3.genruntimeconfig.cache
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork3\LabWork3\LabWork3\obj\Debug\net9.0\ref\LabWork3.dll

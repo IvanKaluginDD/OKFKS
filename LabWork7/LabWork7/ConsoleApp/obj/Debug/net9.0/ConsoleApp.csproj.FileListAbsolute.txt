@@ -1,0 +1,14 @@
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\bin\Debug\net9.0\ConsoleApp.exe
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\bin\Debug\net9.0\ConsoleApp.deps.json
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\bin\Debug\net9.0\ConsoleApp.runtimeconfig.json
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\bin\Debug\net9.0\ConsoleApp.dll
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\bin\Debug\net9.0\ConsoleApp.pdb
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ConsoleApp.AssemblyInfo.cs
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ConsoleApp.dll
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\refint\ConsoleApp.dll
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ConsoleApp.pdb
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ConsoleApp.genruntimeconfig.cache
+C:\Users\Иван\Desktop\Labs\OKFKS\LabWork7\LabWork7\ConsoleApp\obj\Debug\net9.0\ref\ConsoleApp.dll

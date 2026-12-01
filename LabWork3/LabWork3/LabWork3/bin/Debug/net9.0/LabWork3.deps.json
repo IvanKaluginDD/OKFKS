@@ -1,0 +1,43 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "LabWork3/1.0.0": {
+        "dependencies": {
+          "Meziantou.Analyzer": "3.0.318",
+          "Roslynator.Analyzers": "5.0.1"
+        },
+        "runtime": {
+          "LabWork3.dll": {}
+        }
+      },
+      "Meziantou.Analyzer/3.0.318": {},
+      "Roslynator.Analyzers/5.0.1": {}
+    }
+  },
+  "libraries": {
+    "LabWork3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Meziantou.Analyzer/3.0.318": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H3nJiK34glwVICWp6EnhQLgftwXvIIMwVFbafG5CXVlnFqXfNN5PToDdNmw7bFzEXfMHE6zwAT8Am89c9W8ThQ==",
+      "path": "meziantou.analyzer/3.0.318",
+      "hashPath": "meziantou.analyzer.3.0.318.nupkg.sha512"
+    },
+    "Roslynator.Analyzers/5.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sCZ0Di4B937wKa9pwKbdsE6Njr8A/FdCLw28+yDKyMaDZ/f8JWxcFn6NOCukzKhCG/eA6M2DbXlKkrPi0g0lIA==",
+      "path": "roslynator.analyzers/5.0.1",
+      "hashPath": "roslynator.analyzers.5.0.1.nupkg.sha512"
+    }
+  }
+}

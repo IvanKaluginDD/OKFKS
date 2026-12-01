@@ -1,0 +1,26 @@
+Renamed Types:
+
+[LabWork8]LabWork8.Program -> [LabWork8]A.A
+{
+	[LabWork8]LabWork8.Program::Main[1]( [System.Runtime]System.String[] ) -> A
+
+	[LabWork8]LabWork8.Program::.ctor[0]( ) skipped:  special name
+	[LabWork8]LabWork8.Program::.cctor[0]( ) skipped:  special name
+
+	System.String [LabWork8]System.String LabWork8.Program::SecretPassword -> A
+}
+
+[LabWork8]LabWork8.MyClass -> [LabWork8]A.a
+{
+	[LabWork8]LabWork8.MyClass::SomeMethod[0]( ) -> A
+
+	[LabWork8]LabWork8.MyClass::.ctor[0]( ) skipped:  special name
+}
+
+Skipped Types:
+
+Renamed Resources:
+
+
+Skipped Resources:
+

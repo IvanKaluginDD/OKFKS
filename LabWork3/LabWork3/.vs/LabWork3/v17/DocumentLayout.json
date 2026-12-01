@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork3\\LabWork3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60E85E6C-54BA-481A-84E7-05DC8DC6C44C}|LabWork3\\LabWork3.csproj|c:\\users\\\u0438\u0432\u0430\u043D\\desktop\\labs\\okfks\\labwork3\\labwork3\\labwork3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E85E6C-54BA-481A-84E7-05DC8DC6C44C}|LabWork3\\LabWork3.csproj|solutionrelative:labwork3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork3\\LabWork3\\LabWork3\\Program.cs",
+              "RelativeDocumentMoniker": "LabWork3\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork3\\LabWork3\\LabWork3\\Program.cs",
+              "RelativeToolTip": "LabWork3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T17:54:26.221Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

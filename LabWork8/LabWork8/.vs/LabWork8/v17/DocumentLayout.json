@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork8\\LabWork8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9DCB4F3-8686-4304-8A9E-D48168783EF2}|LabWork8\\LabWork8.csproj|c:\\users\\\u0438\u0432\u0430\u043D\\desktop\\labs\\okfks\\labwork8\\labwork8\\labwork8\\~\\desktop\\lab8_result\\labwork8.decompiled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9DCB4F3-8686-4304-8A9E-D48168783EF2}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\~\\desktop\\lab8_result\\labwork8.decompiled.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9DCB4F3-8686-4304-8A9E-D48168783EF2}|LabWork8\\LabWork8.csproj|c:\\users\\\u0438\u0432\u0430\u043D\\desktop\\labs\\okfks\\labwork8\\labwork8\\labwork8\\obfuscar.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E9DCB4F3-8686-4304-8A9E-D48168783EF2}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\obfuscar.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9DCB4F3-8686-4304-8A9E-D48168783EF2}|LabWork8\\LabWork8.csproj|c:\\users\\\u0438\u0432\u0430\u043D\\desktop\\labs\\okfks\\labwork8\\labwork8\\labwork8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9DCB4F3-8686-4304-8A9E-D48168783EF2}|LabWork8\\LabWork8.csproj|solutionrelative:labwork8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LabWork8.decompiled.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork8\\LabWork8\\LabWork8\\~\\Desktop\\Lab8_Result\\LabWork8.decompiled.cs",
+              "RelativeDocumentMoniker": "LabWork8\\~\\Desktop\\Lab8_Result\\LabWork8.decompiled.cs",
+              "ToolTip": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork8\\LabWork8\\LabWork8\\~\\Desktop\\Lab8_Result\\LabWork8.decompiled.cs",
+              "RelativeToolTip": "LabWork8\\~\\Desktop\\Lab8_Result\\LabWork8.decompiled.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T18:28:52.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork8\\LabWork8\\LabWork8\\Program.cs",
+              "RelativeDocumentMoniker": "LabWork8\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork8\\LabWork8\\LabWork8\\Program.cs",
+              "RelativeToolTip": "LabWork8\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwB0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T16:05:40.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "obfuscar.xml",
+              "DocumentMoniker": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork8\\LabWork8\\LabWork8\\obfuscar.xml",
+              "RelativeDocumentMoniker": "LabWork8\\obfuscar.xml",
+              "ToolTip": "C:\\Users\\\u0418\u0432\u0430\u043D\\Desktop\\Labs\\OKFKS\\LabWork8\\LabWork8\\LabWork8\\obfuscar.xml",
+              "RelativeToolTip": "LabWork8\\obfuscar.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-10-28T16:12:07.299Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
